@@ -668,6 +668,33 @@ a {
   font-size: clamp(2.6rem, 5vw, 4rem);
 }
 
+/* Partnerblok vlak boven de footer: logo ligt vrij op de paginaachtergrond, zonder kader. */
+.partner-section {
+  padding: 0 0 70px;
+}
+
+.partner-card {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  text-align: center;
+}
+
+.partner-logo {
+  width: 220px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.partner-card p {
+  margin: 0;
+  max-width: 520px;
+  color: var(--muted);
+  font-weight: 400;
+}
+
 .page-hero {
   padding: 70px 0 80px;
 }
@@ -1339,6 +1366,15 @@ a {
   .hero-card,
   .contact-card {
     padding: 28px;
+  }
+
+  .partner-card {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .partner-logo {
+    width: 170px;
   }
 
   .footer-inner {
