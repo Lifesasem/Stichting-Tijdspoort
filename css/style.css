@@ -362,20 +362,15 @@ a {
 }
 
 .section-heading {
-  display: flex;
-  gap: 40px;
-  align-items: end;
-  justify-content: space-between;
   margin-bottom: 55px;
 }
 
 .section-heading h2 {
-  max-width: 720px;
-  margin-bottom: 0;
+  margin-bottom: 10px;
 }
 
 .section-heading p {
-  max-width: 410px;
+  max-width: 65ch;
   color: var(--muted);
 }
 
@@ -1155,17 +1150,11 @@ a {
 }
 
 .page-anbi .section-heading {
-  display: block;
   margin-bottom: 26px;
 }
 
 .page-anbi .section-heading h2 {
-  max-width: none;
   margin-bottom: 8px;
-}
-
-.page-anbi .section-heading p {
-  max-width: 65ch;
 }
 
 .info-list--spaced {
@@ -1181,20 +1170,9 @@ a {
   font-size: 0.85rem;
 }
 
-/* Homepage: koptekst en toelichting onder elkaar in plaats van naast elkaar,
-   zonder de gedeelde .section-heading/.split-layout op andere pagina's te wijzigen. */
+/* Homepage: iets compactere ruimte onder de sectiekoppen. */
 .page-home .section-heading {
-  display: block;
   margin-bottom: 40px;
-}
-
-.page-home .section-heading h2 {
-  max-width: none;
-  margin-bottom: 10px;
-}
-
-.page-home .section-heading p {
-  max-width: 65ch;
 }
 
 .page-home .split-layout {
@@ -1253,10 +1231,6 @@ a {
 
   .hero {
     min-height: auto;
-  }
-
-  .section-heading {
-    display: block;
   }
 
   .cards-grid,
