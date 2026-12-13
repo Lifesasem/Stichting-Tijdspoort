@@ -8,9 +8,9 @@
   <link rel="icon" type="image/png" href="assets/images/logo-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=__ASSET_VERSION__">
-  <script src="js/main.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@600&family=Hanken+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/home.css?v=__ASSET_VERSION__">
+  <script src="js/home.js?v=__ASSET_VERSION__" defer></script>
 </head>
 
 <body class="page-home">
@@ -19,269 +19,148 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="index.html" aria-label="Stichting Tijdspoort">
-        <span class="logo-mark"><img src="assets/images/logo-icon.png" alt=""></span>
-        <span>
-          <strong>Tijdspoort</strong>
-          <small>Verleden beleven. Verhalen verbinden. Toekomst inspireren.</small>
-        </span>
+        <img src="assets/images/logo-icon.png" alt="" width="224" height="214">
+        <strong>Tijdspoort</strong>
       </a>
 
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menu openen">
         Menu
       </button>
 
       <nav id="main-nav" class="main-nav" aria-label="Hoofdnavigatie">
-        <a href="index.html">Home</a>
         <a href="beleving-1787.html">Beleving 1787</a>
         <a href="onderwijs.html">Onderwijs</a>
         <a href="groepen-bedrijven.html">Groepen</a>
         <a href="anbi.html">ANBI</a>
-        <a class="button button-small" href="mailto:info@tijdspoort.nl?subject=Belangstelling%20Tijdspoort">Blijf op de hoogte</a>
+        <a class="btn btn--quiet btn--small" href="mailto:info@tijdspoort.nl?subject=Belangstelling%20Tijdspoort">Blijf op de hoogte</a>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
-    <section id="home" class="hero">
-      <div class="container hero-layout">
-        <div class="hero-content">
-          <p class="eyebrow">Amersfoort, 1787</p>
-          <h1>De stad staat op scherp.</h1>
-          <p class="hero-text">
-            Stap tijdens een meeslepende VR-route in het Amersfoort van 1787. 
-            Volg drie inwoners door een verdeelde stad waar militairen en opgeslagen buskruit de spanning opvoeren en bescherming omslaat in gevaar.
-          </p>
-          <p class="hero-lead"><em>Wat bedoeld is om de stad te beschermen, verandert in een explosieve dreiging van binnenuit.</em></p>
-          <div class="hero-actions">
-            <a class="button" href="#route">Ontdek de route</a>
-            <a class="text-link" href="mailto:info@tijdspoort.nl?subject=Belangstelling%20Tijdspoort">Blijf op de hoogte</a>
+    <section id="home" class="hero" data-loop aria-label="Amersfoort 1787">
+      <div class="hero-smoke" aria-hidden="true"><span></span><span></span></div>
+
+      <div class="container hero-inner">
+        <h1 class="hero-title">
+          <span class="hero-title-city">Amersfoort</span>
+          <span class="hero-title-year">1787</span>
+        </h1>
+        <p class="hero-sub">Een wandelroute met VR op de vier plekken waar het echt gebeurde.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#route">Verken de route</a>
+        </div>
+      </div>
+
+      <figure class="hero-plate" data-slot="hero" data-alt="Definitief VR-beeld of locatiefotografie van het brandende Amersfoort van 1787">
+        <img
+          src="assets/images/historisch/springen-der-kleine-kerk-bewerkt.webp"
+          alt="Bewerkte achttiende-eeuwse prent van de brandende Kleine Kerk in Amersfoort: vlammen en rook slaan uit het dak, de toren staat er nog naast"
+          width="1024" height="1536"
+          fetchpriority="high"
+        >
+        <span class="hero-ember" aria-hidden="true"></span>
+        <button class="btn btn--quiet btn--small loop-toggle" type="button" data-loop-toggle data-keep aria-pressed="false">Pauzeer rook</button>
+      </figure>
+
+      <p class="hero-caption">Artistieke bewerking van ‘Springen der Kleine Kerk te Amersfoort’, Rijksmuseum RP‑P‑OB‑85.755.</p>
+    </section>
+
+    <section id="stad" class="statement">
+      <div class="container">
+        <h2>Dezelfde straten.<br>Een verdwenen wereld.</h2>
+        <div class="statement-body">
+          <p>Vier Tijdspoorten openen in de binnenstad: Havik, De Hof, Onze Lieve Vrouwekerkhof en de Koppelpoort.</p>
+          <div>
+            <p>Je staat in het Amersfoort van nu, zet de bril op en ziet dezelfde plek veranderen in de stad van 1787. Militairen en opgeslagen buskruit voeren de spanning op; de stad staat op scherp.</p>
+            <p>Volg een zoon, zijn geliefde en zijn vader door een stad die langzaam uiteenvalt.</p>
           </div>
         </div>
-        <div class="hero-media">
-          <video
-            data-hero-video
-            poster="assets/images/hero/tijdspoort-hero-1787-poster.webp"
-            preload="none"
-            muted
-            playsinline
-            aria-hidden="true"
-          >
-            <source src="assets/video/tijdspoort-hero-1787.mp4" type="video/mp4">
-          </video>
-        </div>
       </div>
     </section>
 
-    <section id="stad" class="section section-soft">
+    <section id="route" class="route">
       <div class="container">
-        <p class="eyebrow">Heden en verleden op dezelfde plek</p>
-        <div class="section-heading">
-          <h2>Dezelfde straten. Een verdwenen wereld.</h2>
-          <p></p>
-          <p>Je staat in het Amersfoort van nu, zet de bril op en ziet dezelfde plek veranderen in de stad van 1787. Volg de oude kaart langs vier bijzondere locaties, waar telkens een nieuwe Tijdspoort naar het verleden opent.</p>
-        </div>
-        <div class="prose">
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section id="route" class="section section-dark">
-      <img
-        class="route-map-background"
-        src="assets/images/tijdvensters/kaart-amersfoort-historisch.webp"
-        alt=""
-        aria-hidden="true"
-        loading="lazy"
-        decoding="async"
-      >
-
-      <div class="container">
-        <p class="eyebrow">De route</p>
-        <div class="section-heading">
-          <h2>Vier scènes, één doorlopende route</h2>
-          <p>
-            Een zoon, zijn geliefde en zijn vader raken verdeeld door de groeiende onrust in het Amersfoort van 1787.
-            Stap in hun leven terwijl er in het hart van de stad een gevaar loert, dat alles zal veranderen.
-          </p>
-        </div>
-
-        <div class="route">
-          <div class="route-line"><div class="route-line-fill"></div></div>
-
-          <article class="route-scene" data-route-scene>
-            <span class="route-scene-number">01</span>
-            <div class="route-scene-body">
-              <h3>Havik</h3>
-              <p>
-                De route begint bij Havik 47. Je maakt kennis met de personages en met het
-                dagelijks leven in de stad, terwijl de militaire aanwezigheid de vertrouwde
-                omgeving onder druk zet.
-              </p>
-            </div>
-          </article>
-
-          <article class="route-scene" data-route-scene>
-            <span class="route-scene-number">02</span>
-            <div class="route-scene-body">
-              <h3>De Hof</h3>
-              <p>
-                Op De Hof komen marktleven, politieke tegenstellingen en geruchten samen.
-                Het onderlinge vertrouwen begint te verschuiven.
-              </p>
-            </div>
-          </article>
-
-          <article class="route-scene" data-route-scene>
-            <span class="route-scene-number">03</span>
-            <div class="route-scene-body">
-              <h3>Onze Lieve Vrouwekerkhof</h3>
-              <p>
-                De verdwenen kapel verschijnt opnieuw op haar oorspronkelijke plek. Hier
-                bereikt het verhaal zijn kantelpunt: Wat als bescherming begon, dreigt zich tegen de stad te keren
-              </p>
-            </div>
-          </article>
-
-          <article class="route-scene" data-route-scene>
-            <span class="route-scene-number">04</span>
-            <div class="route-scene-body">
-              <h3>Koppelpoort</h3>
-              <p>
-                Bij de Koppelpoort kijk je terug op wat er is gebeurd. De poort beschermt
-                en controleert tegelijk en vormt het vertrekpunt voor de vraag wat
-                bescherming betekent.
-              </p>
-            </div>
-          </article>
-        </div>
-
-        <p class="route-meta">De route is nog in ontwikkeling; de beoogde duur is circa 60 minuten, waarvan 20 minuten VR-scènes.</p>
-      </div>
-    </section>
-
-    <section id="kantelpunt" class="turning-point">
-      <div class="container">
-        <div class="turning-point-inner">
-          <p class="eyebrow">Het kantelpunt</p>
-          <h2>Het gevaar binnen de muren.</h2>
-          <p class="turning-point-prose">
-            In de Onze Lieve Vrouwekapel ligt munitie opgeslagen voor de verdediging van Amersfoort. Een begrijpelijke keuze in een onrustige tijd, totdat veiligheid en gevaar niet langer van elkaar te onderscheiden zijn.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section id="veiligheidsparadox" class="section reflection">
-      <div class="container split-layout">
-        <div>
-          <p class="eyebrow">De vraag blijft</p>
-          <h2>Wat beschermt ons nu?</h2>
-          <p>
-            Tijdspoort gebruikt deze historische gebeurtenis om een bredere vraag te
-            onderzoeken: wanneer maakt bescherming ons juist afhankelijk of kwetsbaar? In
-            het educatieve programma gebruiken we hiervoor het beeld van de Trojaanse
-            veiligheidsparadox; een educatief kader van Tijdspoort dat de historische ervaring verbindt met het heden en de toekomst.
-          </p>
-        </div>
-        <div class="prose">
-          <p>
-            Moderne voorbeelden, van digitale systemen tot fysieke infrastructuur, nodigen uit tot onderzoek en gesprek, niet tot een simpele vergelijking met achttiende-eeuws buskruit.
-          </p>
-          <ol class="reflection-steps">
-            <li>Beleef</li>
-            <li>Bespreek</li>
-            <li>Onderzoek</li>
-            <li>Weeg af</li>
-            <li>Formuleer</li>
+        <h2>Vier plekken, één verhaal</h2>
+        <div class="route-layout">
+          <ol class="route-list">
+            <li data-reveal style="--i: 0">
+              <a class="route-row" data-route-row href="beleving-1787.html">
+                <h3>Havik</h3>
+                <p>De route begint bij Havik 47: het dagelijks leven van 1787, onder groeiende militaire druk.</p>
+                <img src="assets/images/locaties/havik-47.jpg" alt="" width="403" height="463">
+              </a>
+            </li>
+            <li data-reveal style="--i: 1">
+              <a class="route-row" data-route-row href="beleving-1787.html">
+                <h3>De Hof</h3>
+                <p>Marktleven, politieke tegenstellingen en geruchten komen samen. Het vertrouwen begint te schuiven.</p>
+                <img src="assets/images/locaties/de-hof.jpg" alt="" width="1400" height="815">
+              </a>
+            </li>
+            <li data-reveal style="--i: 2">
+              <a class="route-row" data-route-row href="beleving-1787.html">
+                <h3>Onze Lieve Vrouwekerkhof</h3>
+                <p>De verdwenen kapel staat weer op haar oorspronkelijke plek. Hier kantelt het verhaal.</p>
+                <img src="assets/images/locaties/onze-lieve-vrouwetoren.jpg" alt="" width="746" height="1100">
+              </a>
+            </li>
+            <li data-reveal style="--i: 3">
+              <a class="route-row" data-route-row href="beleving-1787.html">
+                <h3>Koppelpoort</h3>
+                <p>De poort beschermt en controleert tegelijk. Hier kijk je terug op wat er is gebeurd.</p>
+                <img src="assets/images/locaties/koppelpoort.jpg" alt="" width="1400" height="815">
+              </a>
+            </li>
           </ol>
-          <p style="margin-top: 18px;"><a class="text-link" href="onderwijs.html">Bekijk de onderwijspagina</a></p>
+
+          <figure class="route-frame" aria-hidden="true">
+            <img data-route-image src="assets/images/locaties/havik-47.jpg" alt="" width="403" height="463">
+            <img data-route-image src="assets/images/locaties/de-hof.jpg" alt="" width="1400" height="815" loading="lazy">
+            <img data-route-image src="assets/images/locaties/onze-lieve-vrouwetoren.jpg" alt="" width="746" height="1100" loading="lazy">
+            <img data-route-image src="assets/images/locaties/koppelpoort.jpg" alt="" width="1400" height="815" loading="lazy">
+            <figcaption>De vier locaties van de route.</figcaption>
+          </figure>
         </div>
+        <p class="route-meta">De route is in ontwikkeling. Beoogde duur: circa 60 minuten, waarvan 20 minuten in VR-scènes.</p>
       </div>
     </section>
 
-    <section id="bezoek" class="section">
+    <section id="kantelpunt" class="turning on-night">
       <div class="container">
-        <p class="eyebrow">Kies je bezoek</p>
-        <div class="section-heading">
-          <h2>Voor wie is Tijdspoort?</h2>
-          <p>Amersfoort 1787 is te beleven door individuele bezoekers, scholen en groepen.</p>
-        </div>
-
-        <div class="info-grid">
-          <div>
-            <h3>Individuele bezoekers</h3>
-            <p>Beleef de route zelfstandig, alleen of samen met anderen.</p>
-            <a class="text-link" href="beleving-1787.html">Lees meer over de beleving</a>
-          </div>
-          <div>
-            <h3>Onderwijs</h3>
-            <p>Voor schoolklassen die de geschiedenis van Amersfoort actief willen ervaren.</p>
-            <a class="text-link" href="onderwijs.html">Bekijk de onderwijspagina</a>
-          </div>
-          <div>
-            <h3>Groepen en bedrijven</h3>
-            <p>Voor groepen en bedrijven die samen door de tijd willen reizen.</p>
-            <a class="text-link" href="groepen-bedrijven.html">Bekijk de groepspagina</a>
-          </div>
-        </div>
+        <h2>Het gevaar zit binnen de muren</h2>
+        <p>In de Onze Lieve Vrouwekapel ligt munitie opgeslagen voor de verdediging van Amersfoort. Een begrijpelijke keuze in een onrustige tijd, tot veiligheid en gevaar niet meer van elkaar te onderscheiden zijn.</p>
       </div>
     </section>
 
-    <section id="erfgoed" class="section section-soft">
-      <div class="container split-layout">
+    <section id="veiligheidsparadox" class="section reflect">
+      <div class="container reflect-layout">
         <div>
-          <p class="eyebrow">Historische en artistieke zorgvuldigheid</p>
-          <h2>Elke scène rust op onderzoek, niet op aanname</h2>
+          <h2>Wat beschermt ons nu?</h2>
+          <p>Tijdspoort verbindt de historische ervaring met vandaag via de Trojaanse veiligheidsparadox, het educatieve kader van de stichting: wanneer maakt bescherming ons juist afhankelijk of kwetsbaar?</p>
+          <p>Moderne voorbeelden, van digitale systemen tot fysieke infrastructuur, nodigen uit tot onderzoek en gesprek.</p>
+          <a class="link" href="onderwijs.html">Zo werkt het in de klas</a>
         </div>
-        <div class="prose">
-          <p>
-            Historici, culturele organisaties en technologische partners werken samen aan
-            de route. Personages en dialogen zijn fictief, maar de politieke spanningen,
-            de munitieopslag en het kantelpunt zijn gebaseerd op historisch onderzoek.
-            Studio Enversed draagt als productiepartner bij aan de realisatie van de VR-ervaring.
-            Historisch adviseur Gerard Raven en de inbreng van een groeiend netwerk van historici, erfgoeddeskundigen en culturele organisaties valideren de historische juistheid van de verhalen.
-          </p>
-          <ul class="check-list">
-            <li>Historisch onderzoek en lokale bronnen</li>
-            <li>Virtual reality op de werkelijke locaties</li>
-            <li>Educatie en cultuurparticipatie</li>
-            <li>Samenwerking met Amersfoortse partners</li>
-          </ul>
-        </div>
+        <ol class="steps" aria-label="De vijf stappen van het onderwijsprogramma">
+          <li>Beleef</li>
+          <li>Bespreek</li>
+          <li>Onderzoek</li>
+          <li>Weeg af</li>
+          <li>Formuleer</li>
+        </ol>
       </div>
     </section>
 
-    <section id="ontstaan" class="section">
-      <div class="container split-layout">
-        <div>
-          <p class="eyebrow">Hoe Tijdspoort ontstond</p>
-          <h2>Erfgoed bewaren door het opnieuw te laten beleven</h2>
-        </div>
-        <div class="prose">
-          <p>
-           Ieder oud voorwerp draagt een verhaal, maar dat verhaal blijft vaak onzichtbaar. 
-           Vanuit het familiebedrijf aan Havik 47 ontstond daarom Stichting Tijdspoort: om het verleden niet alleen te bewaren, maar mensen er met nieuwe technieken middenin te plaatsen.
-          </p>
-          <blockquote class="quote">
-            "Ik ben trots op onze familie en hoe we generaties erfgoed en antiek hebben bewaard,
-            en dit nu levendig kunnen doorgeven aan iedereen."
-            <cite>— Henk van Ramselaar</cite>
-          </blockquote>
-        </div>
-      </div>
-
+    <section id="ontstaan" class="section origin">
       <div class="container">
-        <div class="container family-container"></div>
-        <div class="family-section">
-          <p class="eyebrow">De familie</p>
-          <div class="person-card family-card">
-            <h3>De familie Van Ramselaar</h3>
-            <span class="person-role">Al meer dan 75 jaar verbonden met Havik 47</span>
-            <p>
-              De oorsprong van Stichting Tijdspoort ligt mede bij de familie Van Ramselaar,
-              die al 75 jaar verbonden is met antiek, erfgoed en de stad Amersfoort.
-            </p>
+        <h2>Begonnen aan Havik 47</h2>
+        <div class="origin-layout">
+          <div>
+            <p>Vanuit het familiebedrijf van de familie Van Ramselaar, al meer dan 75 jaar aan Havik 47, ontstond Stichting Tijdspoort: het verleden niet alleen bewaren, maar mensen er middenin plaatsen.</p>
+            <blockquote class="quote">
+              “Ik ben trots op onze familie en hoe we generaties erfgoed en antiek hebben bewaard, en dit nu levendig kunnen doorgeven aan iedereen.”
+              <cite>Henk van Ramselaar</cite>
+            </blockquote>
             <details class="family-more">
               <summary>Lees meer over de familie</summary>
               <div class="family-more-content">
@@ -295,7 +174,7 @@
                 </p>
                 <p>
                   De broers waren daarnaast nauw verbonden met het Amersfoortse voetbal. Gerard
-                  – binnen de familie bekend als Muus – speelde in lokale elftallen. Henk bouwde
+                  (binnen de familie bekend als Muus) speelde in lokale elftallen. Henk bouwde
                   een markante loopbaan op in het betaalde voetbal en kwam als onverzettelijke
                   verdediger uit voor HVC, RCH, Blauw-Wit en SC Amersfoort. Hij speelde bij RCH
                   samen met Johan Neeskens en werd later landelijk bekend door de langste
@@ -324,76 +203,70 @@
                   class="family-more-photo"
                   src="assets/images/locaties/havik-47.jpg"
                   alt="Havik 47, het rijksmonument Het Verdwaalde Schaap"
+                  width="403" height="463"
                   loading="lazy"
-                  onerror="this.remove()"
                 >
               </div>
             </details>
           </div>
-        </div>
-
-        <div class="info-grid" style="margin-top: 24px;">
           <div>
-            <h3>Organisatie</h3>
-            <p>
-              Stichting Tijdspoort werkt volgens de Governance Code Cultuur, met een
-              duidelijke scheiding tussen bestuur en dagelijkse uitvoering door Rogier
-              Schuhmacher en Amber van Ramselaar.
-            </p>
-          </div>
-          <div>
-            <h3>Samenwerken</h3>
-            <p>
-              We komen graag in contact met erfgoedinstellingen, fondsen, scholen,
-              bedrijven en andere betrokken partners.
-            </p>
-          </div>
-          <div>
-            <h3>Transparantie</h3>
-            <p>
-              Bestuurssamenstelling, beleidsdocumenten en verantwoording vind je op de
-              <a href="anbi.html">ANBI &amp; transparantie</a>-pagina.
-            </p>
+            <h3>Elke scène rust op onderzoek, niet op aanname</h3>
+            <p>Personages en dialogen zijn fictief; de politieke spanningen, de munitieopslag en het kantelpunt zijn historisch onderbouwd. Studio Enversed bouwt als productiepartner de VR-ervaring; historisch adviseur Gerard Raven en een groeiend netwerk van historici en erfgoedorganisaties bewaken de juistheid.</p>
+            <p>De stichting volgt de Governance Code Cultuur, met gescheiden bestuur en dagelijkse uitvoering door Rogier Schuhmacher en Amber van Ramselaar; verantwoording staat op de <a class="link" href="anbi.html">ANBI-pagina</a>.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="tickets" class="section section-soft">
-      <div class="container contact-card">
-        <div>
-          <p class="eyebrow">Blijf op de hoogte</p>
-          <h2>Als eerste weten wanneer Tijdspoort opent</h2>
-          <p>
-            Ontvang een bericht zodra de eerste tickets beschikbaar zijn. Ook voor scholen,
-            groepen, bedrijven en mogelijke partners horen we nu al graag van je interesse
-            of samenwerkingsideeën.
-          </p>
-        </div>
-        <a class="button" href="mailto:info@tijdspoort.nl">Interesse doorgeven</a>
-      </div>
-    </section>
+    <section id="bezoek" class="section">
+      <div class="container">
+        <h2>Voor wie is Tijdspoort?</h2>
+        <dl class="visit-paths">
+          <div>
+            <dt>Individuele bezoekers</dt>
+            <dd>Loop de route zelfstandig, alleen of samen met anderen.</dd>
+            <dd><a class="link" href="beleving-1787.html">Lees over de beleving</a></dd>
+          </div>
+          <div>
+            <dt>Onderwijs</dt>
+            <dd>Voor klassen die de geschiedenis van Amersfoort actief willen ervaren.</dd>
+            <dd><a class="link" href="onderwijs.html">Bekijk de onderwijspagina</a></dd>
+          </div>
+          <div>
+            <dt>Groepen en bedrijven</dt>
+            <dd>Voor wie samen door de tijd wil reizen.</dd>
+            <dd><a class="link" href="groepen-bedrijven.html">Bekijk de groepspagina</a></dd>
+          </div>
+        </dl>
 
-    <section class="partner-section">
-      <div class="container partner-card">
-        <img class="partner-logo" src="assets/images/logo-provincie-utrecht.png" alt="Logo provincie Utrecht">
+        <div id="tickets" class="closing">
+          <div>
+            <h2>Als eerste weten wanneer Tijdspoort opent</h2>
+            <p>Ontvang een bericht zodra de eerste tickets beschikbaar zijn. Ook de interesse en samenwerkingsideeën van scholen, groepen, bedrijven en mogelijke partners horen we nu al graag.</p>
+          </div>
+          <a class="btn" href="mailto:info@tijdspoort.nl">Geef je interesse door</a>
+        </div>
+
+        <div class="partner">
+          <img src="assets/images/logo-provincie-utrecht.png" alt="Logo provincie Utrecht" width="864" height="116">
+          <p>Tijdspoort werkt samen met de provincie Utrecht.</p>
+        </div>
       </div>
     </section>
   </main>
 
-
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>
-        © <span id="current-year"></span> Stichting Tijdspoort —
-        <span class="footer-tagline">Verleden beleven. Verhalen verbinden. Toekomst inspireren.</span>
-      </p>
-      <div>
-        <a class="footer-link-placeholder" href="#" aria-disabled="true" title="Binnenkort beschikbaar">Privacy</a>
-        <a href="anbi.html">ANBI &amp; transparantie</a>
+    <div class="container">
+      <p class="footer-mast">Tijdspoort</p>
+      <div class="footer-inner">
+        <p>© <span id="current-year"></span> Stichting Tijdspoort. Verleden beleven, verhalen verbinden, toekomst inspireren.</p>
+        <div class="footer-links">
+          <span class="footer-link-placeholder" title="Binnenkort beschikbaar">Privacy</span>
+          <a href="anbi.html">ANBI &amp; transparantie</a>
+        </div>
+        <p class="footer-note">De heroprent is een artistieke bewerking van ‘Springen der Kleine Kerk te Amersfoort’ (Rijksmuseum, RP‑P‑OB‑85.755), geen archiefreproductie.</p>
       </div>
     </div>
   </footer>
 </body>
 </html>
-
