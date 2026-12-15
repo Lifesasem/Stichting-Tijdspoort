@@ -1,0 +1,51 @@
+/* Laad dit bestand na home.css. Gebruik .sub-hero voor een eigen omslag per pagina. */
+.sub-hero { position:relative; isolation:isolate; padding:clamp(9rem,13vw,14rem) 0 clamp(4rem,7vw,8rem); }
+.sub-hero img { position:absolute; inset:0 0 0 auto; width:72%; height:100%; object-fit:cover; z-index:-2; filter:grayscale(1) sepia(.24); }
+.sub-hero::before { content:""; position:absolute; inset:0; z-index:-1;
+  background:linear-gradient(90deg,var(--color-night) 28%,transparent 93%),
+    linear-gradient(var(--color-night),transparent 40%,#070a12aa); }
+.sub-hero h1,.credits dt { font:600 clamp(2rem,4vw,4rem)/1.08 var(--font-display); text-transform:uppercase; }
+.sub-hero h1 { font-size:clamp(2rem,8vw,8.5rem); margin:0 0 var(--space-xl); }
+.sub-hero h1 span { color:var(--color-accent); display:block; }
+.sub-hero p { font-size:var(--text-lg); max-width:min(40ch,48%); margin-bottom:var(--space-lg); }
+.credits > div,.sources > div { display:grid; grid-template-columns:29% 1fr; gap:var(--space-xl); padding:var(--space-xl) 0; border-top:1px solid var(--color-rule); }
+.credits > div:last-child { border-bottom:1px solid var(--color-rule); }
+.credits h2,.sources h2 { font:700 var(--text-md)/1.5 var(--font-body); text-transform:none; }
+.credits h2 span { color:var(--color-accent-deep); margin-right:var(--space-sm); }
+.credits dt { font-size:clamp(1.7rem,3.4vw,3.5rem); overflow-wrap:anywhere; }
+.credits dd,.sources dd { max-width:58ch; margin-top:var(--space-md); color:var(--color-ink-2); }
+.credits dt + dt { margin-top:var(--space-md); }
+.sources { background:var(--color-paper-2); }
+.sources dt { font-weight:700; }
+.sources dd + dt { margin-top:var(--space-xl); }
+@media(max-width:760px) {
+  .sub-hero img { width:100%; }
+  .sub-hero::before { background:linear-gradient(var(--color-night),#070a1277 26%,var(--color-night) 80%); }
+  .sub-hero h1 { font-size:9vw; text-shadow:0 2px 24px #000; }
+  .sub-hero p { max-width:36ch; }
+  .credits > div,.sources > div { grid-template-columns:1fr; gap:var(--space-lg); }
+}
+
+/* Fondsen op de Hall of Fame. De individuele breedtes compenseren
+   de vorm van het beeldmerk en witruimte in de oorspronkelijke PNG. */
+.credits > .support { row-gap:var(--space-lg); }
+.support p { max-width:58ch; color:var(--color-ink-2); }
+.fund-logos {
+  grid-column:1 / -1;
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  align-items:center;
+  gap:clamp(12px,1.8vw,32px);
+  list-style:none;
+  margin:0;
+  padding:var(--space-md) 0;
+}
+.fund-logos a { display:grid; grid-template-rows:minmax(0,1fr); grid-template-columns:minmax(0,1fr); place-items:center; min-height:80px; height:clamp(80px,8vw,120px); }
+.fund-logos img { width:var(--logo-width,100%); height:100%; min-height:0; object-fit:contain; }
+.fund-dioraphte { --logo-width:70%; }
+.fund-hein { --logo-width:94%; }
+.fund-cultuur { --logo-width:80%; }
+@media (max-width:64rem) {
+  .fund-logos { grid-template-columns:repeat(2,minmax(0,1fr)); max-width:620px; width:100%; margin-inline:auto; column-gap:6%; }
+  .fund-logos .fund-provincie { grid-column:1 / -1; width:min(80%,320px); justify-self:center; }
+}
