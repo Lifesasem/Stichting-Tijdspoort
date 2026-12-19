@@ -1,0 +1,212 @@
+.tp-menu {position:relative;margin-left:auto;font:700 1rem/1.35 var(--font-body,system-ui)}
+.tp-menu summary {display:flex;align-items:center;gap:10px;list-style:none;cursor:pointer;background:#0c1018ed;color:#fff7eb;min-height:46px;padding:10px 16px;border:1px solid #ffffff59;border-radius:4px}
+.tp-menu summary::-webkit-details-marker {display:none}
+.tp-menu svg {width:27px;height:24px;color:inherit}
+.tp-menu summary:after {content:"";width:7px;height:7px;transform:rotate(45deg);border:solid currentColor;border-width:0 2px 2px 0;margin:-4px 2px 0 3px}
+.tp-menu[open] summary:after {transform:rotate(225deg);margin:4px 2px 0 3px}
+.tp-menu nav {position:absolute;top:calc(100% + 10px);right:0;width:min(310px,88vw);max-height:calc(100svh - 104px);overflow:auto;background:#10141c;color:#fff7eb;border:1px solid #ffffff33;box-shadow:0 15px 40px #0005;padding:6px 18px;z-index:20}
+.tp-menu a {display:flex;align-items:center;justify-content:space-between;text-decoration:none;padding:15px 0;color:inherit;font-weight:600}
+.tp-menu a+a {border-top:1px solid #ffffff21}
+.tp-menu a:after {content:"→";color:#ff8040}
+.tp-menu a:is(:hover,:focus-visible,[aria-current]),.tp-menu summary:hover {color:#ff894c}
+
+/* Gedeelde navigatie en voettekst */
+.header-inner {gap:16px}
+.tp-contact {margin-left:auto;color:#fff;text-decoration:none;background:#0d101acc;padding:11px 16px;font-weight:700;font-size:1rem}
+.tp-contact:hover {text-decoration:underline}
+.tp-menu {margin-left:0}
+.supporters {background:white;padding:35px 0 22px}
+.supporters p,.eyebrow,.step,.person-role {font-weight:700;font-size:.86rem;text-transform:uppercase;letter-spacing:.11em}
+.supporters p{text-align:center;color:#444}
+.bottom-nav {display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:24px}
+.bottom-nav a{text-decoration:none;padding:6px 0}
+.bottom-nav a:hover,.footer-inner a:hover {color:white;text-decoration:underline}
+main h2,.sub-hero h1 {line-height:1.16;max-width:none;letter-spacing:0}
+main h2 {text-wrap:balance}
+main h2 span,.hero-sub {text-wrap:pretty}
+.btn,.link {white-space:normal;line-height:1.35}
+.btn {text-align:center;max-width:100%}
+.hero-sub {max-width:30rem;text-shadow:0 1px 5px #090e18}
+.hero-title-year {margin-top:0}
+#stad {padding:clamp(50px,7vw,110px) 0}
+.panorama {display:grid;grid-template-columns: 39fr 55fr;gap:6%;align-items:center}
+.panorama h2 {font-size:clamp(2rem,4vw,4.4rem);margin:18px 0 24px}
+.panorama p:not(.eyebrow){max-width:44ch;color:#e3ded4;margin-bottom:16px}
+.panorama .link,.panorama .eyebrow {color:#ff8949}
+.panorama figure {position:relative;overflow:hidden}
+.panorama img {width:100%;height:auto}
+.panorama figure:after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,#090f1833,transparent 28%)}
+#route h2 span{display:inline-block;white-space:nowrap}
+#route h2{line-height:1.28;font-size:clamp(2rem,5.3vw,5rem)}
+.facts,.family-link{margin-top:20px}
+.scenes,.cards-grid {padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,34px);margin:40px 0 0}
+.scenes a{display:block;text-decoration:none}
+.scenes a>div,.feature-card img {width:100%;aspect-ratio:5/4;object-fit:cover;overflow:hidden;margin-bottom:20px;background:#d6d2c8}
+.scenes img {width:100%;height:100%;object-fit:cover;filter:sepia(.26) saturate(.72);transition:transform .65s ease}
+.scenes li:nth-child(3) img,.feature-card--toren img {object-position:center 65%}
+.scenes span,.feature-card h3,.person-card h3,.info-list h3,.document-card h3 {display:block;font:600 clamp(1.25rem,1.58vw,1.75rem)/1.3 var(--font-display);text-transform:uppercase;margin-bottom:10px;overflow-wrap:anywhere}
+.scenes span:after {content:" ↗";font:1rem system-ui;color:#a43b07}
+.scenes a:is(:hover,:focus-visible) img {transform:scale(1.055)}
+.scenes a:is(:hover,:focus-visible) span {color:#a43b07}
+.turning {background:linear-gradient(95deg,#090f18f5,#090f18ce),url('../assets/images/historisch/lieve-vrouwekerk--rp-p-1905-599.webp') center 66%/cover}
+.turning h2{max-width:17ch}
+.closing {align-items:center}
+.closing .eyebrow {color:#9e3806;font-size:.9rem;margin:0 0 16px}
+.sub-hero h1 {font-size:clamp(3rem,7.3vw,7.2rem)}
+.sub-hero h1 span {color:#ff843e}
+.sub-hero:before {background:linear-gradient(90deg,#0b0f18 29%,#0b0f18c9 48%,#0b0f1812 88%),linear-gradient(#0b0f18a8,transparent 45%,#070a1266)}
+.sub-hero p {text-shadow:0 1px 5px #070a12}
+.practical{padding:21px 0;color:#ffe9cc;background:#191e28;font-weight:700}
+.page-section,.page-section-tight {padding:clamp(42px,6vw,94px) 0}
+.page-section-tight {padding-top:10px}
+.section-soft {background:var(--color-paper-2)}
+.section-heading {max-width:890px;margin-bottom:34px}
+.section-heading p,.prose>*+*,.note,.page-section .btn {margin-top:18px}
+.prose,.page-card,.note {max-width:76ch}
+.split-layout {display:grid;grid-template-columns: 4fr 5fr;gap:8%}
+.eyebrow,.step,.person-role {color:#963808;margin-bottom:12px;display:block}
+.steps-grid,.team-grid,.document-grid {display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr))}
+.person-card,.document-card,.info-list>div {border-top:1px solid #b6b5b4;padding:22px 0}
+.document-link,.link-list a {display:inline-block;margin-top:12px;font-weight:700}
+.info-list>div {display:grid;grid-template-columns:1fr 2fr;gap:30px}
+.info-list dt {font-weight:700}
+.info-list dd {overflow-wrap:anywhere}
+.support .link {grid-column:2}
+.credits {padding-top:32px}
+.check-list,.link-list {padding-left:22px;max-width:68ch}
+.check-list li {margin-bottom:18px}
+@media(min-width:961px){
+ .hero-title-year{font-size:min(26vw,24rem)}
+ .hero-sub{max-width:min(40vw,29rem)}
+}
+@media(max-width:960px){
+ .panorama,.split-layout{grid-template-columns:1fr;gap:32px}
+ .panorama p:not(.eyebrow){max-width:60ch}
+ .scenes,.cards-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}
+ .closing{grid-template-columns:1fr;gap:24px;justify-items:start}
+ .hero-title-year{font-size:clamp(7rem,34vw,15rem)}
+}
+@media(max-width:760px){
+ .support .link {grid-column:1}
+ .sub-hero:before{background:linear-gradient(#090e19c9,#090e19b8 45%,#090e19fa)}
+ .sub-hero h1 {font-size:clamp(2rem,9vw,4rem)}
+ .info-list>div{grid-template-columns:1fr;gap:8px}
+ .header-inner{gap:8px}
+ .tp-contact {display:none}
+ .tp-menu{margin-left:auto}
+ .tp-menu summary{padding:10px;gap:7px}
+ .logo{gap:8px}
+ .logo strong{font-size:1.23rem}
+ .logo img{width:34px;height:34px}
+ main h2 {font-size:clamp(2rem,8vw,3rem)}
+ #route h2 span{display:block}
+ .bottom-nav {display:grid;grid-template-columns:1fr 1fr}
+ .hero-title-city{font-size:clamp(2rem,9vw,4.2rem)}
+}
+@media(max-width:560px){
+ .scenes,.cards-grid{grid-template-columns:1fr}
+ .scenes a>div,.feature-card img {aspect-ratio:16/9}
+ .scenes span {font-size:1.48rem}
+}
+@media(prefers-reduced-motion:no-preference){
+ .arrived {animation:rise .75s ease-out calc(var(--i,0)*90ms) both}
+ @keyframes rise{from{opacity:.2;transform:translateY(14px)}to{opacity:1;transform:none}}
+ .hero-smoke span:first-child{animation:smoke-drift-a 4.8s ease-out both}
+ .hero-ember{animation:ember-breathe 4.8s ease-in-out both}
+}
+@media(prefers-reduced-motion:reduce){
+ .scenes a:is(:hover,:focus-visible) img{transform:none}
+}
+.tp-menu .menu-updates {display:none}
+@media (max-width:760px){.tp-menu .menu-updates{display:flex}}
+@media (max-width:350px){.logo strong{font-size:1.04rem}.tp-menu svg{width:21px}}
+.sub-hero .btn,.closing .btn {padding-block:12px}
+.sub-hero p {text-wrap:pretty}
+.page-anbi .sub-hero h1{font-size:clamp(2rem,6.1vw,6rem)}
+#tickets .eyebrow {color:#963808}
+
+/* Bezoekers, familie en organisatie */
+@media(min-width: 960px){
+ .visit-paths>div{grid-template-columns:1fr 1.35fr 15rem;align-items:center}
+ .visit-paths dd:last-child{justify-self:start}
+}
+.tp-story,.tp-lead,.tp-board {display:grid;gap:clamp(20px,4vw,70px);margin:3rem 0;align-items:center}
+.tp-story{grid-template-columns:1.5fr 1fr;border-top:1px solid var(--color-rule);padding-top:4rem}
+.tp-story p,.tp-lead p,#team h3,.tp-history{margin-block:1rem}
+.tp-story img,.origin-layout figure img{width:100%;height:auto;display:block}
+main figcaption{font-size:.92rem;margin-top:.7rem}
+.tp-arms{width:120px;margin:2rem auto;display:block}
+.origin-layout .quote{font-style:italic;font-weight:400;color:#62646a}
+.tp-lead{grid-template-columns:min(24vw,240px) 1fr}
+.tp-board{grid-template-columns:repeat(3,1fr);align-items:start}
+.tp-face{display:grid;place-items:center;aspect-ratio:1;width:min(100%,108px);background:#10232a;color:#ffac74;border-radius:50%;font:600 2rem var(--font-display);margin-bottom:1rem}
+.tp-lead .tp-face{width:100%;font-size:clamp(2rem,6vw,5rem)}
+#team h3,.tp-board h4{font:600 clamp(1.45rem,2.4vw,2.4rem)/1.2 var(--font-display);text-transform:uppercase}
+.credits dt .tp-face{display:inline-grid;width:2.6rem;font-size:1rem;vertical-align:middle;margin:0 .6rem .4rem 0}
+#tp-request,#tp-request label{display:grid;gap:.55rem;min-width:0}
+#tp-request{gap:1rem;margin-top:1.5rem}
+#tp-request :is(input,textarea){width:100%;min-width:0;font:inherit;border:1px solid #747474;background:white;color:#10141c;padding:.65rem}
+#tp-request button{cursor:pointer;white-space:normal}
+#aanvraag,#team{scroll-margin-top:100px}
+main .sub-hero h1{overflow-wrap:anywhere;text-wrap:balance}
+.scenes li,.feature-card,.tp-image-parent{position:relative}
+@media(max-width:760px){
+ .tp-story,.tp-board,.tp-lead{grid-template-columns:1fr}
+ .tp-lead .tp-face{width:108px}
+ .tp-board>div{display:grid;grid-template-columns:72px 1fr;column-gap:16px;align-items:center}
+ .tp-board .tp-face{grid-row:span 2;margin:0}
+ .tp-story h2,#team h2{font-size:clamp(2rem,8vw,3rem)}
+}
+
+#stad {scroll-margin-top:68px}
+.panorama figure:after {pointer-events:none}
+@media(min-width:961px){.feature-card .step{min-height:3em}.feature-card h3{min-height:2.6em}}
+@media(max-width:959px){.visit-paths>div{grid-template-columns:1fr;gap:12px}.visit-paths dd:last-child{justify-self:start}}
+
+/* Historisch kader en educatie */
+.tp-context,.tp-bronnen{background:#f0ede8;color:#142332}
+.tp-context h2,.tp-sbb h2,.tp-bronnen summary{font:600 clamp(2rem,3.8vw,3.8rem)/1.18 var(--font-display);letter-spacing:0;text-transform:uppercase;max-width:36ch}
+.tp-kader{display:grid;grid-template-columns:1fr 1fr .65fr;gap:clamp(22px,3vw,54px);margin-top:2.5rem;align-items:start}
+.tp-kader>div+div{border-left:1px solid #bc805c;padding-left:clamp(22px,3vw,54px)}
+.tp-kader h3{margin:1.55rem 0 .35rem;font:700 1.16rem/1.35 var(--font-body)}
+.tp-kader p,.tp-sbb p,.tp-bronnen dd{line-height:1.62;font-size:1.07rem;max-width:68ch}
+.tp-kader img{display:block;width:100%;height:auto}
+.tp-kader .tp-verantwoording,.tp-kader figcaption{font-size:.94rem;line-height:1.5;margin-top:1.2rem;color:#47515b}
+.tp-klas,.tp-sbb{background:#fff;color:#15202e}
+.tp-vragen,.tp-sbb>.container{display:grid;grid-template-columns:minmax(0,1fr) minmax(185px,28%);gap:2rem;align-items:center}
+.tp-vragen figure{max-width:255px;justify-self:center}
+.tp-vragen figure img{display:block;width:100%;height:auto;max-height:430px;object-fit:contain}
+.tp-vragen li::marker{color:#ad4f1d}
+.tp-enversed{display:block;width:min(100%,320px);height:auto;margin:0}
+.tp-bel{display:inline-flex;align-items:center;gap:.7rem;min-height:44px;font-weight:700;text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tp-bel:hover,.tp-bel:focus-visible{text-decoration:underline}
+.tp-bel img{display:block;width:34px;height:29px}
+.footer-inner{align-items:center}
+.footer-inner .tp-bel{margin-left:auto;color:#fff7eb}
+.tp-lead .tp-bel{margin-top:8px}
+.tp-bronnen{scroll-margin-top:94px}
+.tp-bronnen summary{max-width:none;cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between}
+.tp-bronnen summary::-webkit-details-marker{display:none}
+.tp-bronnen summary::after{content:"+";font:400 2.5rem/1 system-ui;color:#964019}
+.tp-bronnen details[open] summary::after{content:"−"}
+.tp-bronnen dl{margin-top:2rem;display:grid;grid-template-columns:1fr 1.5fr;column-gap:2rem}
+.tp-bronnen dt,.tp-bronnen dd{padding:1rem 0;border-top:1px solid #ccc6bc}
+.tp-bronnen dt{font-weight:bold}
+.tp-sbb p{margin-top:1rem}
+.tp-sbb img{justify-self:end;max-width:100%;object-fit:contain}
+@media(max-width:1050px){
+ .tp-kader{grid-template-columns:1fr 1fr}
+ .tp-kader figure{grid-column:1/-1;max-width:310px;justify-self:center}
+}
+@media(max-width:760px){
+ .tp-kader,.tp-vragen,.tp-sbb>.container,.tp-bronnen dl{display:block}
+ .tp-kader>div+div{border:none;padding:0;margin-top:1rem}
+ .tp-kader figure,.tp-vragen figure{margin:2rem auto 0}
+ .tp-vragen figure{max-width:185px}
+ .tp-sbb img{margin:1rem 0 0;width:128px;height:auto}
+ .tp-bronnen dd{border:0;padding-top:0}
+ .tp-bronnen dt{padding-bottom:.35rem}
+ .footer-inner .tp-bel{justify-content:flex-end;width:100%}
+}
+main img[src*="havik-47-960"]{object-position:35% 50%}.tp-sbb img{width:min(100%,225px);height:auto}
+#hall-of-fame{scroll-margin-top:100px}
